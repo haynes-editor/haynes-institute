@@ -1,0 +1,16 @@
+---
+title: Search the Library
+permalink: /search/
+layout: page
+---
+
+<h1>Search the Library</h1>
+<link rel="stylesheet" href="{{ '/pagefind/pagefind-ui.css' | relative_url }}">
+<div id="library-search"></div>
+<p id="library-search-fallback"><a href="{{ '/resources/' | relative_url }}">Browse all resources</a></p>
+<script src="{{ '/pagefind/pagefind-ui.js' | relative_url }}"></script>
+<script>
+  if (window.PagefindUI) {
+    new PagefindUI({ element: "#library-search", showImages: false });
+  }
+</script>

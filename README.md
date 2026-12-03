@@ -10,14 +10,20 @@ Install dependencies:
 bundle install
 ```
 
-Run the site:
+Build the site and its library search index (requires Node.js as well as Ruby):
 
 ```powershell
-bundle exec jekyll serve
+bundle exec jekyll build
+npx --yes pagefind@1.6.0 --site _site
+npx --yes pagefind@1.6.0 --site _site --serve
 ```
 
-Then open `http://localhost:4000`.
+Use the preview URL printed by Pagefind, then open **Search**. Rebuild after editing a work.
+
+## Adding a Work
+
+Add a Markdown file under `_resources/` using an existing entry as a model. Set its title, author, category, date_text, status, summary, and topics. Link the source edition, then place the reviewed text below the source note. Use `Source linked` for records without on-site text. Pagefind searches the text on resource pages, not the text inside linked PDFs.
 
 ## GitHub Pages
 
-This project uses the `github-pages` gem for compatibility. Push the repository to GitHub, then enable Pages in the repository settings.
+To publish the search index, set **Settings > Pages > Build and deployment > Source** to **GitHub Actions**. The Pages workflow builds Jekyll and indexes the generated library before deployment. A branch-only Jekyll build does not generate the index.
