@@ -3,6 +3,14 @@ title: The Haynes Institute
 body_class: home
 ---
 
+<form class="home-library-search" action="{{ '/search/' | relative_url }}" method="get" role="search" aria-label="Library">
+  <label for="home-library-query">Search the Library</label>
+  <div class="home-library-search__controls">
+    <input id="home-library-query" type="search" name="q" placeholder="Title, author, or phrase" required>
+    <button class="button button--primary" type="submit">Search</button>
+  </div>
+</form>
+
 <section class="hero">
   <div class="hero__content">
     <p class="eyebrow">New from The Haynes Institute</p>

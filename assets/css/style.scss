@@ -22,6 +22,36 @@
   box-sizing: border-box;
 }
 
+.home-library-search {
+  width: min(100% - 2rem, 40rem);
+  margin: 1.25rem auto;
+}
+
+.home-library-search label {
+  display: block;
+  margin-bottom: .4rem;
+  font-weight: 600;
+}
+
+.home-library-search__controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .5rem;
+}
+
+.home-library-search input {
+  min-width: 0;
+  border: 1px solid var(--muted);
+  border-radius: 4px;
+  padding: .65rem .75rem;
+  font: inherit;
+}
+
+.home-library-search :focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
 html {
   background: var(--paper);
   color: var(--ink);

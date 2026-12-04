@@ -38,7 +38,7 @@ This timeline gathers selected people, confessions, institutions, and events tha
 | **1663-1728** | **Cotton Mather** | New England Congregational minister, theologian, historian and prolific author. |
 | **1689** | **Second London Baptist Confession** | Particular Baptists publish the famous 1689 edition of their confession, substantially sharing the Reformed theological architecture of Westminster and Savoy while expressing Baptist ecclesiology. |
 | **1703-1758** | **Jonathan Edwards** | New England Congregational minister, revival preacher and major Reformed theologian. |
-| **1711-c. 1786** | **Jupiter Hammon** | Enslaved New Yorker, Christian poet and one of the earliest published Black American writers. |
+| **1711-c. 1806** | **[Jupiter Hammon]({{ '/files/hammon/' | relative_url }})** | Enslaved Long Island poet and Christian writer. The exact year of his death is uncertain. |
 | **1714-1770** | **George Whitefield** | Calvinistic Methodist evangelist and central figure in the transatlantic evangelical awakening. |
 | **c. 1730s-1740s** | **First Great Awakening** | Transatlantic evangelical revival associated with Edwards, Whitefield and others. |
 | **July 8, 1741** | ***Sinners in the Hands of an Angry God*** | Edwards preaches the famous sermon at Enfield, Connecticut. |
@@ -53,6 +53,8 @@ This timeline gathers selected people, confessions, institutions, and events tha
 | **1795-1858** | **Samuel Eli Cornish** | Presbyterian minister, abolitionist, editor and pioneering Black journalist. |
 | **1797-1847** | **Theodore Sedgwick Wright** | Presbyterian minister, abolitionist and one of the earliest Black graduates of an American theological seminary. |
 | **1797-1878** | **Charles Hodge** | Princeton theologian and one of the principal representatives of nineteenth-century American Presbyterian theology. |
+| **July 4, 1801** | **[Haynes on true republicanism]({{ '/resources/lemuel-haynes-true-republicanism/' | relative_url }})** | Lemuel Haynes delivers his Independence Day discourse in Rutland, Vermont. |
+| **c. 1803-c. 1858** | **[William Watkins]({{ '/resources/william-watkins-christian-education/' | relative_url }})** | Baltimore educator and minister who addressed the Moral Reform Society in Philadelphia on Christian education in 1836. [Maryland State Archives](https://msa.maryland.gov/megafile/msa/speccol/sc5400/sc5496/002500/002535/html/002535bio.html) |
 | **1805** | **Haynes preaches against Universalism** | Haynes delivers *Universal Salvation, a Very Ancient Doctrine, with Some Account of the Life and Character of Its Author*. |
 | **1807** | **First African Presbyterian Church** | Historic Black Presbyterian congregation established in Philadelphia. |
 | **1807-1870** | **James W. C. Pennington** | Presbyterian minister, theologian, abolitionist, historian and author. |
@@ -66,9 +68,10 @@ This timeline gathers selected people, confessions, institutions, and events tha
 | **1847-1903** | **Lewis Johnston Jr.** | Black Covenanter minister, educated at Geneva and Allegheny and ordained in the RPCNA. |
 | **1847-1928** | **Samuel Jackson Fisher** | Black Presbyterian minister, educator and prolific author. |
 | **1850-1937** | **Francis J. Grimké** | Presbyterian pastor, theologian and writer with a substantial surviving sermon and literary corpus. |
+| **1850-1900** | **[E. K. Love]({{ '/resources/e-k-love-doom-of-the-wicked/' | relative_url }})** | Baptist pastor, author, and denominational leader in Georgia. [New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/articles/arts-culture/e-k-love-1850-1900/) |
 | **1851-1921** | **B. B. Warfield** | Princeton theologian and major representative of confessional Presbyterian theology. |
 | **1854-1921** | **Herman Bavinck** | Dutch Reformed theologian and author of *Reformed Dogmatics*. |
-| **1858-1917** | **W. Bishop Johnson** | Black Baptist pastor, editor and denominational leader; important witness to the Calvinistic identity of nineteenth-century Black Baptists. |
+| **1858-1917** | **[W. Bishop Johnson]({{ '/resources/william-bishop-johnson-wheels-of-providence/' | relative_url }})** | Black Baptist pastor, editor and denominational leader; important witness to the Calvinistic identity of nineteenth-century Black Baptists. |
 | **1859-1924** | **E. C. Morris** | Baptist minister, writer and major early National Baptist leader. |
 | **1859-1937** | **Henry Ossawa Tanner** | Black American painter whose Christian art belongs naturally within this broader cultural inheritance. |
 | **1861-1865** | **American Civil War** | The defining military crisis over Union and slavery. |

@@ -17,6 +17,11 @@ Selected video resources for doctrine, church life, preaching, apologetics, miss
   <a href="#preaching-and-apologetics">Preaching and Apologetics</a>
   <a href="#missions-africa-and-the-global-church">Missions, Africa, and Global Church</a>
   <a href="#conrad-mbewe-sermons-and-addresses">Conrad Mbewe</a>
+  <a href="#thabiti-anyabwile">Thabiti Anyabwile</a>
+  <a href="#voddie-baucham">Voddie Baucham</a>
+  <a href="#hb-charles-jr">H. B. Charles Jr.</a>
+  <a href="#eric-russ">Eric Russ</a>
+  <a href="#paul-pitts-iii">Paul Pitts III</a>
 </nav>
 
 ## <span id="doctrine-and-christian-living">Doctrine and Christian Living</span>
@@ -195,5 +200,150 @@ Selected video resources for doctrine, church life, preaching, apologetics, miss
     <span>Trial</span>
     <h2>Satan Has Asked to Sift You</h2>
     <p>Conrad Mbewe</p>
+  </a>
+</div>
+
+## <span id="thabiti-anyabwile">Thabiti Anyabwile</span>
+
+<div class="video-library">
+  <a class="video-card" href="https://www.youtube.com/watch?v=k4q9d932lOo">
+    <span>Galatians 5</span>
+    <h2>Gospel Freedom, Gospel Fruit</h2>
+    <p>The Gospel Coalition</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=Vp5P-FF2Xpk">
+    <span>Church History</span>
+    <h2>How Thabiti Anyabwile Processes the Moral Failures of His Historical Heroes</h2>
+    <p>The Gospel Coalition</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=S8ci6jCB_qg">
+    <span>2 Corinthians 12:5-10</span>
+    <h2>Boasting in Weakness</h2>
+    <p>Southeastern Seminary</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=JKmkar9eDjY">
+    <span>2 Timothy 4:15-16</span>
+    <h2>Having an Average Ambition</h2>
+    <p>Truth Endures</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=A4MF2ZCIjjM">
+    <span>Christian Life</span>
+    <h2>When the Foundations Are Destroyed</h2>
+    <p>Ligonier Ministries</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=69UeVaEd10Q">
+    <span>CROSS 2013</span>
+    <h2>Beauty from Ashes: The Plight of Man and the Purposes of God</h2>
+    <p>Truth Endures</p>
+  </a>
+</div>
+
+## <span id="voddie-baucham">Voddie Baucham</span>
+
+<div class="video-library">
+  <a class="video-card" href="https://www.youtube.com/watch?v=QXHWTrys3RY">
+    <span>Apologetics</span>
+    <h2>Engaging a Culture at War with God</h2>
+    <p>New Saint Andrews College</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=9jYtODX22ZY">
+    <span>Christian Life</span>
+    <h2>Do Not Love the World</h2>
+    <p>Ligonier Ministries</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=Yaj7tBY2UGI">
+    <span>Temptation</span>
+    <h2>The World, the Flesh, and the Devil</h2>
+    <p>Ligonier Ministries</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=ooioEJVbuz4">
+    <span>Fellowship</span>
+    <h2>Fellowship with Jesus Christ</h2>
+    <p>Grace Family Baptist Church</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=A9LQaXgw9-8">
+    <span>Doctrine</span>
+    <h2>Election and Predestination</h2>
+    <p>Grace Family Baptist Church</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=nMfKlqMNnw0">
+    <span>Scripture</span>
+    <h2>Why I Choose to Believe the Bible</h2>
+    <p>Grace Family Baptist Church</p>
+  </a>
+</div>
+
+## <span id="hb-charles-jr">H. B. Charles Jr.</span>
+
+<div class="video-library">
+  <a class="video-card" href="https://www.youtube.com/watch?v=arKCVqjNBFM">
+    <span>Providence</span>
+    <h2>Does God Control Everything?</h2>
+    <p>Ligonier Ministries</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=3rUykwzPYmg">
+    <span>Mark 1:35-39</span>
+    <h2>The Priorities of Jesus</h2>
+    <p>Southeastern Seminary</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=_owIXX5NNCg">
+    <span>Ecclesiastes 2:12-17</span>
+    <h2>The Way of Wisdom</h2>
+    <p>Cutting It Straight</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=pyZwPJyUeNs">
+    <span>Romans 12:2</span>
+    <h2>Transformed by the Renewing of Your Mind</h2>
+    <p>Cutting It Straight</p>
+  </a>
+</div>
+
+## <span id="eric-russ">Eric Russ</span>
+
+<div class="video-library">
+  <a class="video-card" href="https://www.youtube.com/watch?v=QIyyd74WVEY">
+    <span>Temptation</span>
+    <h2>The Battle Against Lust</h2>
+    <p>Christ Covenant Church</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=tJ1QwalBmto">
+    <span>Christian Life</span>
+    <h2>Why Settle for Less?</h2>
+    <p>Christ Covenant Church</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=O96W_5DLVlI">
+    <span>The Cross</span>
+    <h2>The Journey from Calvary to Your Heart</h2>
+    <p>Christ Covenant Church</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=q9LpB_eqZ4A">
+    <span>Humility</span>
+    <h2>God Treasures Humility</h2>
+    <p>Christ Covenant Church</p>
+  </a>
+</div>
+
+## <span id="paul-pitts-iii">Paul Pitts III</span>
+
+<div class="video-library">
+  <a class="video-card" href="https://www.youtube.com/watch?v=yvppMjjl3yw">
+    <span>Hebrews 1:1-4</span>
+    <h2>The Exceptional Excellence of Christ</h2>
+    <p>RESOLVED:YTH</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=Py6JWUfvDHU">
+    <span>Chapel</span>
+    <h2>Paul Pitts III | October 15th</h2>
+    <p>The Master's University</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=3tcUHprrxBo">
+    <span>Suffering</span>
+    <h2>Why Do Good Things Happen to Bad People?</h2>
+    <p>Bethany Bible Church Thousand Oaks</p>
+  </a>
+  <a class="video-card" href="https://www.youtube.com/watch?v=FXdm-VtPP9s">
+    <span>Second Coming</span>
+    <h2>Assurance at the Second Coming</h2>
+    <p>Bethany Bible Church Thousand Oaks</p>
   </a>
 </div>

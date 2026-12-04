@@ -11,6 +11,8 @@ layout: page
 <script src="{{ '/pagefind/pagefind-ui.js' | relative_url }}"></script>
 <script>
   if (window.PagefindUI) {
-    new PagefindUI({ element: "#library-search", showImages: false });
+    const search = new PagefindUI({ element: "#library-search", showImages: false });
+    const query = new URLSearchParams(window.location.search).get("q");
+    if (query && query.trim()) search.triggerSearch(query.trim());
   }
 </script>
