@@ -9,6 +9,12 @@ layout: page
 These biographies gather resources by person so readers can move directly into a particular author's life, writings, addresses, sermons, and related historical material.
 
 <div class="resource-index">
+  <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/sanders/' | relative_url }}">
+    <img class="author-thumb" src="{{ '/assets/images/authors/daniel-j-sanders.png' | relative_url }}" alt="">
+    <span>Daniel Jackson Sanders</span>
+    <h2>Daniel Jackson Sanders Biography</h2>
+    <p>Presbyterian minister, newspaper editor, and first Black president of Biddle University.</p>
+  </a>
   <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/boyd/' | relative_url }}">
     <img class="author-thumb" src="{{ '/assets/images/authors/richard-henry-boyd.png' | relative_url }}" alt="Portrait of Richard Henry Boyd">
     <span>Richard Henry Boyd</span>

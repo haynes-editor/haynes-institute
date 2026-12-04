@@ -67,6 +67,7 @@ This timeline gathers selected people, confessions, institutions, and events tha
 | **1843-1922** | **[Richard Henry Boyd]({{ '/files/boyd/' | relative_url }})** | Baptist minister and editor who founded the National Baptist Publishing Board in Nashville. |
 | **1845-1928** | **Matthew Anderson** | Black Presbyterian pastor, author and institution-builder in Philadelphia. |
 | **1847-1903** | **Lewis Johnston Jr.** | Black Covenanter minister, educated at Geneva and Allegheny and ordained in the RPCNA. |
+| **1847-1907** | **[Daniel Jackson Sanders]({{ '/files/sanders/' | relative_url }})** | Presbyterian editor and first Black president of Biddle University. |
 | **1847-1928** | **Samuel Jackson Fisher** | Black Presbyterian minister, educator and prolific author. |
 | **1850-1937** | **Francis J. Grimké** | Presbyterian pastor, theologian and writer with a substantial surviving sermon and literary corpus. |
 | **1850-1900** | **[E. K. Love]({{ '/files/love/' | relative_url }})** | Baptist pastor, author, and denominational leader in Georgia. [New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/articles/arts-culture/e-k-love-1850-1900/) |
