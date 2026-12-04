@@ -9,6 +9,12 @@ layout: page
 These biographies gather resources by person so readers can move directly into a particular author's life, writings, addresses, sermons, and related historical material.
 
 <div class="resource-index">
+  <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/boyd/' | relative_url }}">
+    <img class="author-thumb" src="{{ '/assets/images/authors/richard-henry-boyd.png' | relative_url }}" alt="Portrait of Richard Henry Boyd">
+    <span>Richard Henry Boyd</span>
+    <h2>Richard Henry Boyd Biography</h2>
+    <p>Baptist minister, editor, and founder of the National Baptist Publishing Board.</p>
+  </a>
   <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/haynes/' | relative_url }}">
     <img class="author-thumb" src="{{ '/assets/images/authors/lemuel-haynes.jpg' | relative_url }}" alt="Illustrated portrait of Lemuel Haynes">
     <span>Lemuel Haynes</span>

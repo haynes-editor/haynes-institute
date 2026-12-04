@@ -37,22 +37,21 @@ body_class: home
     <h2>Your next good read.</h2>
   </div>
   <div class="recommended-list">
-    <a class="article-card" href="{{ '/resources/e-k-love-what-is-regeneration/' | relative_url }}">
-      <span>Sermon</span>
-      {% include author-badge.html author="E. K. Love" %}
-      <h3>What is Regeneration?</h3>
-      <p>E. K. Love explains the necessity, character, divine agency, and effects of the new birth from John 3:7.</p>
+    <a class="article-card" href="{{ '/resources/r-h-boyd-sunday-school-commentary-1908/' | relative_url }}">
+      <span>Sunday School Commentary</span>
+      {% include author-badge.html author="Richard Henry Boyd" %}
+      <h3>National Baptist Sunday School Lesson Commentary for 1908</h3>
+      <p>Read the original volume edited by R. H. Boyd and W. S. Ellington for National Baptist Sunday school teachers.</p>
     </a>
-    <a class="article-card" href="https://www.monergism.com/thethreshold/sdg/sibbes/The%20Bruised%20Reed%20and%20Smoking%20-%20Richard%20Sibbes.pdf">
-      <span>Devotional</span>
-      {% include author-badge.html author="Richard Sibbes" %}
-      <h3>A Bruised Reed</h3>
-      <p>Richard Sibbes on Christ's tenderness toward weak, wounded, and repentant saints.</p>
+    <a class="article-card" href="{{ '/resources/n-h-pius-outline-of-baptist-history/' | relative_url }}">
+      <span>Baptist History</span>
+      <h3>An Outline of Baptist History</h3>
+      <p>N. H. Pius traces Baptist history and the growth of Black Baptist churches in his 1911 book.</p>
     </a>
-    <a class="article-card" href="https://www.reformedontheweb.com/miscellaneous/pastor-theologian-albert-mohler.pdf">
-      <span>Pastoral Theology</span>
-      <h3>The Pastor As Theologian</h3>
-      <p>A call for pastors to serve the church with doctrinal clarity and theological conviction.</p>
+    <a class="article-card" href="{{ '/assets/downloads/theological-kernels-reader-edition.pdf' | relative_url }}">
+      <span>Baptist Catechism</span>
+      <h3>Theological Kernels</h3>
+      <p>J. T. Brown on Baptist doctrine and church polity, in the Haynes Institute reader edition.</p>
     </a>
 
   </div>

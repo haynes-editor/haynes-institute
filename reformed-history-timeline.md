@@ -64,6 +64,7 @@ This timeline gathers selected people, confessions, institutions, and events tha
 | **1834-1892** | **Charles H. Spurgeon** | Particular Baptist preacher whose sermons circulate internationally. |
 | **1836-1918** | **A. A. Hodge** | Presbyterian theologian and successor to Charles Hodge at Princeton. |
 | **1836-1921** | **Augustus Hopkins Strong** | Baptist theologian later explicitly used by Black Baptist writers including J. T. Brown. |
+| **1843-1922** | **[Richard Henry Boyd]({{ '/files/boyd/' | relative_url }})** | Baptist minister and editor who founded the National Baptist Publishing Board in Nashville. |
 | **1845-1928** | **Matthew Anderson** | Black Presbyterian pastor, author and institution-builder in Philadelphia. |
 | **1847-1903** | **Lewis Johnston Jr.** | Black Covenanter minister, educated at Geneva and Allegheny and ordained in the RPCNA. |
 | **1847-1928** | **Samuel Jackson Fisher** | Black Presbyterian minister, educator and prolific author. |

@@ -10,6 +10,21 @@ permalink: /books/
 
 Downloadable books, catechisms, confessions, and ministry resources for doctrine, devotion, household formation, apologetics, and pastoral work.
 
+## National Baptist History and Teaching
+
+<div class="book-list">
+  <a class="book-card" href="{{ '/resources/r-h-boyd-sunday-school-commentary-1908/' | relative_url }}">
+    <span>Commentary &middot; Original scan</span>
+    <h2>National Baptist Sunday School Lesson Commentary for 1908</h2>
+    <p>R. H. Boyd, editor; W. S. Ellington, associate editor.</p>
+  </a>
+  <a class="book-card" href="{{ '/resources/n-h-pius-outline-of-baptist-history/' | relative_url }}">
+    <span>Baptist history &middot; Full text</span>
+    <h2>An Outline of Baptist History</h2>
+    <p>N. H. Pius, 1911.</p>
+  </a>
+</div>
+
 ## Catechisms, Confessions, and Worship
 
 <div class="book-list">

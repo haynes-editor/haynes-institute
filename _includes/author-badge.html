@@ -3,6 +3,8 @@
 {% case author_name %}
   {% when "Lemuel Haynes" %}
     {% assign author_image = "/assets/images/authors/lemuel-haynes.jpg" %}
+  {% when "Richard Henry Boyd" %}
+    {% assign author_image = "/assets/images/authors/richard-henry-boyd.png" %}
   {% when "Jupiter Hammon" %}
     {% assign author_image = "/assets/images/authors/jupiter-hammon.jpg" %}
   {% when "Joseph H. Jackson" %}
@@ -20,7 +22,7 @@
 {% endcase %}
 {% if author_image %}
   <span class="author-badge {{ include.class }}">
-    <img src="{{ author_image | relative_url }}" alt="Illustrated portrait of {{ author_name }}">
+    <img src="{{ author_image | relative_url }}" alt="">
     <span>{{ author_name }}</span>
   </span>
 {% endif %}

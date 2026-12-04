@@ -21,7 +21,7 @@ layout: default
     <dl class="resource-meta">
       {% if page.author %}
         {% assign profile = site.data.library_authors[page.author] %}
-        <div><dt>Author</dt><dd data-pagefind-filter="Author">
+        <div><dt>{{ page.credit_role | default: "Author" | escape }}</dt><dd data-pagefind-filter="Author">
           {% if profile %}
             <a href="{{ profile | relative_url }}">{{ page.author | escape }}</a>
           {% else %}
@@ -37,7 +37,7 @@ layout: default
     {% if page.author %}
       <section aria-labelledby="cite-work" data-pagefind-ignore>
         <h2 id="cite-work">Cite This Page</h2>
-        <p>{{ page.author | escape }}. &ldquo;{{ page.title | escape }}.&rdquo; The Haynes Institute{% if page.status %} ({{ page.status | escape }}){% endif %}. <a href="{{ page.url | absolute_url }}">Permanent link</a>.</p>
+        <p>{{ page.author | escape }}{% if page.credit_role == "Editor" %}, ed{% endif %}. &ldquo;{{ page.title | escape }}.&rdquo; The Haynes Institute{% if page.status %} ({{ page.status | escape }}){% endif %}. <a href="{{ page.url | absolute_url }}">Permanent link</a>.</p>
         {% if page.source_citation %}
           <p><strong>Original source:</strong> {{ page.source_citation | escape }}{% if page.source_url %} <a href="{{ page.source_url | escape }}">View source</a>{% endif %}</p>
         {% endif %}
