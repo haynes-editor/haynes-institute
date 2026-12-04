@@ -2,6 +2,7 @@
 title: Books
 description: Downloadable books, catechisms, confessions, and pastoral ministry resources.
 layout: page
+page_class: library-catalog
 permalink: /books/
 ---
 

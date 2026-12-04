@@ -2,6 +2,7 @@
 title: Catechisms, Confessions, and Worship
 description: Catechisms, confessions, and worship texts for doctrinal instruction, household formation, and church life.
 layout: page
+page_class: library-catalog
 permalink: /catechisms-confessions-worship/
 ---
 

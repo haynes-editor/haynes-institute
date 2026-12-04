@@ -22,7 +22,7 @@ Use the preview URL printed by Pagefind, then open **Search**. Rebuild after edi
 
 ## Adding a Work
 
-Add a Markdown file under `_resources/` using an existing entry as a model. Set its title, author, category, date_text, status, description, and topics. The description appears on the page and in its search metadata. Where known, record the edition and print page numbers in `source_citation` and link the digital witness in `source_url`. Use `Source linked` for records without on-site text, and distinguish excerpts from complete texts. Pagefind searches on-site text, not linked PDFs or video audio.
+Add a Markdown file under `_resources/` once there is readable text to publish. Set its title, author, category, date_text, status, description, and topics. The description appears on the page and in its search metadata. Record the edition and print page numbers where known in `source_citation`, and link the digital witness in `source_url`. Distinguish excerpts and provisional transcriptions from checked reading texts. Keep source-only leads in the recovery inventory, outside the public site. Pagefind searches on-site text, not linked PDFs or video audio.
 
 The written library is at `/resources/`; the video library is at `/videos/`. Teaching series in the video library are listed in `_data/teaching_videos.yml`.
 

@@ -1,7 +1,8 @@
 ---
 title: Sermons and Works of Lemuel Haynes
-description: Read sermons, excerpts, and addresses by Lemuel Haynes, including his works on regeneration, universal salvation, and true republicanism.
+description: Read sermons and excerpts by Lemuel Haynes, including his works on regeneration and universal salvation.
 layout: page
+page_class: library-catalog
 permalink: /lemuel-haynes-works/
 redirect_from:
   - /resources/lemuel-haynes-sermons/
@@ -11,15 +12,9 @@ redirect_from:
 
 Sermons, excerpts, and addresses by Lemuel Haynes (1753-1833), a Congregational minister and Revolutionary War veteran. [Read his biography]({{ '/files/haynes/' | relative_url }}).
 
-<div class="resource-index">
+<ul class="catalog-list" aria-label="Works by Lemuel Haynes">
   {% assign resources = site.resources | where: "author", "Lemuel Haynes" | sort: "title" %}
   {% for resource in resources %}
-    <a class="resource-index__item" href="{{ resource.url | relative_url }}">
-      <span>{{ resource.category }}</span>
-      {% include author-badge.html author="Lemuel Haynes" %}
-      <h2>{{ resource.title }}</h2>
-      <p>{{ resource.date_text | escape }} · {{ resource.status | escape }}</p>
-      <p>{{ resource.description }}</p>
-    </a>
+    {% include catalog-work.html work=resource url=resource.url %}
   {% endfor %}
-</div>
+</ul>

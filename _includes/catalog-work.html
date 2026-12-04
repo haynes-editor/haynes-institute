@@ -1,0 +1,16 @@
+{% assign work = include.work %}
+<li>
+  <a class="catalog-row" href="{{ include.url | relative_url }}">
+    <div class="catalog-row__main">
+      <h2>{{ work.title | escape }}</h2>
+      {% if work.author or work.date_text %}
+        <p class="catalog-row__byline">{{ work.author | escape }}{% if work.author and work.date_text %} &middot; {% endif %}{{ work.date_text | escape }}</p>
+      {% endif %}
+      {% if work.description %}<p class="catalog-row__description">{{ work.description | escape }}</p>{% endif %}
+    </div>
+    <div class="catalog-row__details">
+      <span class="catalog-row__category">{{ work.category | escape }}</span>
+      {% if work.status %}<span>{{ work.status | escape }}</span>{% endif %}
+    </div>
+  </a>
+</li>

@@ -3,7 +3,7 @@ title: Video Library
 description: Selected video resources for doctrine, church life, preaching, apologetics, missions, and Christian formation.
 layout: page
 permalink: /videos/
-page_class: wide-page
+page_class: wide-page library-catalog
 video_modal: true
 search_format: Video Library
 redirect_from:

@@ -53,7 +53,7 @@ This timeline gathers selected people, confessions, institutions, and events tha
 | **1795-1858** | **Samuel Eli Cornish** | Presbyterian minister, abolitionist, editor and pioneering Black journalist. |
 | **1797-1847** | **Theodore Sedgwick Wright** | Presbyterian minister, abolitionist and one of the earliest Black graduates of an American theological seminary. |
 | **1797-1878** | **Charles Hodge** | Princeton theologian and one of the principal representatives of nineteenth-century American Presbyterian theology. |
-| **July 4, 1801** | **[Haynes on true republicanism]({{ '/resources/lemuel-haynes-true-republicanism/' | relative_url }})** | Lemuel Haynes delivers his Independence Day discourse in Rutland, Vermont. |
+| **July 4, 1801** | **Haynes on true republicanism** | Lemuel Haynes delivers his Independence Day discourse in Rutland, Vermont. |
 | **c. 1803-c. 1858** | **[William Watkins]({{ '/resources/william-watkins-christian-education/' | relative_url }})** | Baltimore educator and minister who addressed the Moral Reform Society in Philadelphia on Christian education in 1836. [Maryland State Archives](https://msa.maryland.gov/megafile/msa/speccol/sc5400/sc5496/002500/002535/html/002535bio.html) |
 | **1805** | **Haynes preaches against Universalism** | Haynes delivers *Universal Salvation, a Very Ancient Doctrine, with Some Account of the Life and Character of Its Author*. |
 | **1807** | **First African Presbyterian Church** | Historic Black Presbyterian congregation established in Philadelphia. |
@@ -68,7 +68,7 @@ This timeline gathers selected people, confessions, institutions, and events tha
 | **1847-1903** | **Lewis Johnston Jr.** | Black Covenanter minister, educated at Geneva and Allegheny and ordained in the RPCNA. |
 | **1847-1928** | **Samuel Jackson Fisher** | Black Presbyterian minister, educator and prolific author. |
 | **1850-1937** | **Francis J. Grimké** | Presbyterian pastor, theologian and writer with a substantial surviving sermon and literary corpus. |
-| **1850-1900** | **[E. K. Love]({{ '/resources/e-k-love-doom-of-the-wicked/' | relative_url }})** | Baptist pastor, author, and denominational leader in Georgia. [New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/articles/arts-culture/e-k-love-1850-1900/) |
+| **1850-1900** | **[E. K. Love]({{ '/files/love/' | relative_url }})** | Baptist pastor, author, and denominational leader in Georgia. [New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/articles/arts-culture/e-k-love-1850-1900/) |
 | **1851-1921** | **B. B. Warfield** | Princeton theologian and major representative of confessional Presbyterian theology. |
 | **1854-1921** | **Herman Bavinck** | Dutch Reformed theologian and author of *Reformed Dogmatics*. |
 | **1858-1917** | **[W. Bishop Johnson]({{ '/resources/william-bishop-johnson-wheels-of-providence/' | relative_url }})** | Black Baptist pastor, editor and denominational leader; important witness to the Calvinistic identity of nineteenth-century Black Baptists. |
