@@ -39,5 +39,6 @@ plugins:
 exclude:
   - Gemfile
   - Gemfile.lock
+  - vendor
   - README.md
   - market_research_for_haynes.md
