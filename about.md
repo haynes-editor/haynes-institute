@@ -1,29 +1,19 @@
 ---
 title: About
-description: About the mission of the Haynes Institute.
+description: How the Haynes Institute began recovering the Reformed writings of Black American Christians, and why we share them.
 layout: page
 ---
 
 # About
 
-The Haynes Institute exists to recover and teach sources at the meeting place of theology, American history, and classical education.
+In his 1911 book [*An Outline of Baptist History*](https://docsouth.unc.edu/church/pius/pius.html#p80), N. H. Pius quoted William Bishop Johnson as saying, "Colored Baptists are Calvanistic in doctrine." We who founded the Haynes Institute already knew of [Lemuel Haynes]({{ '/files/haynes/' | relative_url }}), the New England Congregationalist known for his sermon defending orthodox doctrines of salvation and judgment. But we were only beginning to discover the wider Reformed-leaning theology of predominantly Black American churches. Johnson's words were a clue that something had changed, or even eroded, between Pius's day and our own.
 
-The name honors Lemuel Haynes, an early Black American minister, Revolutionary War veteran, and writer whose life joined Christian conviction, learned preaching, and public courage.
+Our project widened again when we read what Pius said about the lack of any fundamental difference in doctrine between Black Baptists and the white brothers and sisters who had segregated themselves from them. "Why should there be?" he asked. We can grieve the deliberate, abhorrent divisions and racial castes of the American church in previous generations and still agree with Pius that it makes sense for these churches to have shared theology and practice. Since 1619, we had "grown up together." We should rejoice, too, in what Christ has built. He has made us one new man in Himself, and Black and white Christians in America have room to live out that unity more faithfully as we hold fast to the old faith of our fathers.
 
-The institute is especially concerned with helping and healing the Black American community through truth-telling, historical memory, moral formation, and careful reading.
+What Pius said, though, hadn't been our experience. Growing up in predominantly Black American churches, we hadn't heard the doctrines of grace taught with any specificity. We hadn't heard names like John Calvin or read a creed, confession, or catechism. Yet there was Lemuel Haynes preaching those doctrines, and there was N. H. Pius telling us how familiar they had been to Black Baptists in his day. We set out to fill that gap in our knowledge of our own church history.
 
-## The Work
+We found that several good saints had already begun to recover the names and works you'll encounter on this site. We also found that catalogs and microfilms scattered across colleges and universities hold a story of the Black American church that predates the one we had come to know.
 
-The work begins with recovering sources worth reading slowly.
+Before there was a Social Gospel, before Black liberation theology flooded our pulpits, before Martin Luther King Jr. became the quintessential "Black pastor," the doctrines of grace were sweetening the sojourns of many a Negro saint, even in the midst of segregation and persecution.
 
-### Theology
-
-Sermons, catechisms, spiritual writings, and careful introductions to the Black church and Christian thought.
-
-### American History
-
-Accounts of men and women whose work shaped churches, schools, families, public life, and the American conscience.
-
-### Classical Education
-
-Reading paths, teaching notes, and source collections that train attention, virtue, memory, and judgment.
+The Haynes Institute exists to recover these primary sources and share them with you in their own voices, for your joy, that Christ's church might be built up: healthy, strong, and radiant.
