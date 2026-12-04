@@ -5,7 +5,8 @@ subtype: Transcription
 author: William Bishop Johnson
 date_text: July 23, 1897
 status: Transcribed sermon
-summary: William Bishop Johnson preaches Genesis 49:10 as a missionary sermon on Christ the promised Shiloh, the certainty of God's prophecy, and the gathering of the nations to his reign.
+description: William Bishop Johnson preaches Genesis 49:10 as a missionary sermon on Christ the promised Shiloh, the certainty of God's prophecy, and the gathering of the nations to his reign.
+source_citation: "The Scourging of a Race, and Other Sermons and Addresses (Washington: Beresford, 1904), pp. 39-49."
 featured: true
 people:
   - William Bishop Johnson

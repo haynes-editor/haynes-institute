@@ -22,7 +22,9 @@ Use the preview URL printed by Pagefind, then open **Search**. Rebuild after edi
 
 ## Adding a Work
 
-Add a Markdown file under `_resources/` using an existing entry as a model. Set its title, author, category, date_text, status, summary, and topics. Link the source edition, then place the reviewed text below the source note. Use `Source linked` for records without on-site text. Pagefind searches the text on resource pages, not the text inside linked PDFs.
+Add a Markdown file under `_resources/` using an existing entry as a model. Set its title, author, category, date_text, status, description, and topics. The description appears on the page and in its search metadata. Where known, record the edition and print page numbers in `source_citation` and link the digital witness in `source_url`. Use `Source linked` for records without on-site text, and distinguish excerpts from complete texts. Pagefind searches on-site text, not linked PDFs or video audio.
+
+The written library is at `/resources/`; the video library is at `/videos/`. Teaching series in the video library are listed in `_data/teaching_videos.yml`.
 
 ## GitHub Pages
 

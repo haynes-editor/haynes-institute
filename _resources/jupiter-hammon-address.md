@@ -4,7 +4,8 @@ category: Primary Source
 author: Jupiter Hammon
 date_text: 1787
 status: Transcribed address
-summary: Jupiter Hammon addresses enslaved and free Black New Yorkers with sober exhortations to Christian obedience, Bible reading, repentance, and the hope of heaven in Christ.
+description: Jupiter Hammon addresses enslaved and free Black New Yorkers with sober exhortations to Christian obedience, Bible reading, repentance, and the hope of heaven in Christ.
+source_citation: "An Address to the Negroes in the State of New-York (New York: Carroll and Patterson, 1787)."
 featured: true
 people:
   - Jupiter Hammon

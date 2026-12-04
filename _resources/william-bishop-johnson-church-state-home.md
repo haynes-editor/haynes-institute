@@ -4,7 +4,8 @@ category: Sermon Excerpt
 author: William Bishop Johnson
 date_text: 1904
 status: Transcribed sermon
-summary: William Bishop Johnson sets the church, the state, and the home in their divinely appointed spheres, with the church as the moral and civilizing force that lifts households, nations, and peoples toward God.
+description: William Bishop Johnson sets the church, the state, and the home in their divinely appointed spheres, with the church as the moral and civilizing force that lifts households, nations, and peoples toward God.
+source_citation: "The Scourging of a Race, and Other Sermons and Addresses (Washington: Beresford, 1904)."
 people:
   - William Bishop Johnson
 topics:

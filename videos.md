@@ -5,6 +5,13 @@ layout: page
 permalink: /videos/
 page_class: wide-page
 video_modal: true
+search_format: Video Library
+redirect_from:
+  - /courses/
+  - /courses/attributes-of-god/
+  - /courses/preaching-1/
+  - /courses/preaching-2/
+  - /courses/expository-apologetics/
 ---
 
 # Video Library
@@ -17,6 +24,9 @@ Selected video resources for doctrine, church life, preaching, apologetics, miss
   <a href="#preaching-and-apologetics">Preaching and Apologetics</a>
   <a href="#missions-africa-and-the-global-church">Missions, Africa, and Global Church</a>
   <a href="#conrad-mbewe-sermons-and-addresses">Conrad Mbewe</a>
+  {% for series in site.data.teaching_videos %}
+    <a href="#{{ series.id }}">{{ series.title | escape }}</a>
+  {% endfor %}
   <a href="#thabiti-anyabwile">Thabiti Anyabwile</a>
   <a href="#voddie-baucham">Voddie Baucham</a>
   <a href="#hb-charles-jr">H. B. Charles Jr.</a>
@@ -122,21 +132,6 @@ Selected video resources for doctrine, church life, preaching, apologetics, miss
 ## <span id="preaching-and-apologetics">Preaching and Apologetics</span>
 
 <div class="video-library">
-  <a class="video-card" href="{{ '/courses/preaching-1/' | relative_url }}">
-    <span>Preaching</span>
-    <h2>Preaching 1</h2>
-    <p>Selected practical videos on sermon preparation, illustration, and delivery.</p>
-  </a>
-  <a class="video-card" href="{{ '/courses/preaching-2/' | relative_url }}">
-    <span>Preaching</span>
-    <h2>Preaching 2</h2>
-    <p>John Piper's Preaching Class arranged as a longer course of lectures and workshops.</p>
-  </a>
-  <a class="video-card" href="{{ '/courses/expository-apologetics/' | relative_url }}">
-    <span>Apologetics</span>
-    <h2>Expository Apologetics</h2>
-    <p>A three-part course from Voddie Baucham.</p>
-  </a>
 </div>
 
 ## <span id="missions-africa-and-the-global-church">Missions, Africa, and the Global Church</span>
@@ -347,3 +342,17 @@ Selected video resources for doctrine, church life, preaching, apologetics, miss
     <p>Bethany Bible Church Thousand Oaks</p>
   </a>
 </div>
+
+{% for series in site.data.teaching_videos %}
+<h2 id="{{ series.id }}">{{ series.title | escape }}</h2>
+{% if series.speaker %}<p>{{ series.speaker | escape }}</p>{% endif %}
+<div class="video-library">
+  {% for video in series.videos %}
+  <a class="video-card" href="{{ video.url | escape }}">
+    <span>{{ series.topic | escape }}</span>
+    <h3>{{ video.title | escape }}</h3>
+    {% if series.speaker %}<p>{{ series.speaker | escape }}</p>{% endif %}
+  </a>
+  {% endfor %}
+</div>
+{% endfor %}

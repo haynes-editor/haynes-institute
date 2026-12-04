@@ -5,7 +5,8 @@ subtype: Transcription
 author: E. K. Love
 date_text: 1890
 status: Transcribed sermon
-summary: E. K. Love explains the necessity, character, divine agency, and effects of the new birth from John 3:7.
+description: E. K. Love explains the necessity, character, divine agency, and effects of the new birth from John 3:7.
+source_citation: "The Negro Baptist Pulpit, ed. E. M. Brawley (American Baptist Publication Society, 1890), pp. 65-80."
 featured: true
 people:
   - E. K. Love

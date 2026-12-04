@@ -1,11 +1,13 @@
 ---
 title: Lemuel Haynes Biography
-description: Works and resources related to Lemuel Haynes.
+description: Read about Lemuel Haynes (1753-1833), a Congregational minister, Revolutionary War veteran, and Calvinist theologian, and find his sermons and addresses.
 layout: page
 permalink: /files/haynes/
 ---
 
 # Lemuel Haynes Biography
+
+[Browse the sermons and works of Lemuel Haynes]({{ '/lemuel-haynes-works/' | relative_url }}).
 
 <figure class="author-profile">
   <img src="{{ '/assets/images/authors/lemuel-haynes.jpg' | relative_url }}" alt="Illustrated portrait of Lemuel Haynes">
@@ -32,7 +34,7 @@ The Haynes Institute treats Haynes as a hero of the faith because he demonstrate
     <a class="resource-index__item" href="{{ resource.url | relative_url }}">
       <span>{{ resource.category }}</span>
       <h2>{{ resource.title }}</h2>
-      <p>{{ resource.summary }}</p>
+      <p>{{ resource.description }}</p>
     </a>
   {% endfor %}
 </div>

@@ -1,6 +1,6 @@
 ---
 title: Jupiter Hammon Biography
-description: Works and resources related to Jupiter Hammon.
+description: A biography of Jupiter Hammon, the Long Island Christian poet, with links to his broadside poems, manuscripts, and 1787 address.
 layout: page
 permalink: /files/hammon/
 ---
@@ -12,7 +12,7 @@ permalink: /files/hammon/
   <figcaption>Jupiter Hammon</figcaption>
 </figure>
 
-Jupiter Hammon was one of the founding figures of early American letters and one of the earliest Protestant writers in North America. Born in 1711 on Long Island, New York, Hammon became known as a poet, essayist, exhorter, and Christian moral teacher. His first published poem, "An Evening Thought: Salvation by Christ, with Penitential Cries," appeared in 1760 and made him one of the earliest published American poets. His later works include addresses, poems, and religious exhortations, most famously "An Address to the Negroes in the State of New-York," delivered to the African Society in New York and printed in 1787.
+Jupiter Hammon was one of the founding figures of early American letters. Born in 1711 on Long Island, New York, Hammon became known as a poet, essayist, exhorter, and Christian moral teacher. His first published poem, [An Evening Thought: Salvation by Christ, with Penitential Cries]({{ '/resources/jupiter-hammon-evening-thought/' | relative_url }}), is dated December 25, 1760 and was printed in 1761. His later works include addresses, poems, and religious exhortations, most famously [An Address to the Negroes in the State of New-York]({{ '/resources/jupiter-hammon-address/' | relative_url }}), delivered to the African Society in New York and printed in 1787.
 
 Hammon's importance is not merely literary. His writings are saturated with Protestant concern for salvation, repentance, Scripture, heaven, judgment, and the duty of holy living. He wrote as a Christian who believed words should awaken the conscience and direct the reader toward Christ. His poems are full of biblical language, especially the language of sin, mercy, death, eternity, and redemption. He is often studied as an early American author, but he should also be read as an evangelical Protestant voice whose literary work was an instrument of exhortation.
 
@@ -32,7 +32,7 @@ The Haynes Institute receives Hammon as a hero of the faith because his works di
     <a class="resource-index__item" href="{{ resource.url | relative_url }}">
       <span>{{ resource.category }}</span>
       <h2>{{ resource.title }}</h2>
-      <p>{{ resource.summary }}</p>
+      <p>{{ resource.description }}</p>
     </a>
   {% endfor %}
 </div>

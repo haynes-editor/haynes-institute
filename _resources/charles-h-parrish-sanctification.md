@@ -5,7 +5,8 @@ subtype: Transcription
 author: Charles H. Parrish
 date_text: 1890
 status: Transcribed sermon
-summary: Charles H. Parrish teaches sanctification as consecration to holy service, progressive holiness in the believer's character, and the Spirit's work through the truth of God's Word.
+description: Charles H. Parrish teaches sanctification as consecration to holy service, progressive holiness in the believer's character, and the Spirit's work through the truth of God's Word.
+source_citation: "The Negro Baptist Pulpit, ed. E. M. Brawley (American Baptist Publication Society, 1890), pp. 91-103."
 people:
   - Charles H. Parrish
 topics:

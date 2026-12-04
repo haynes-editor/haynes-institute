@@ -40,7 +40,7 @@ Love died suddenly on April 24, 1900. He was not an old man, but he had already 
     <a class="resource-index__item" href="{{ resource.url | relative_url }}">
       <span>{{ resource.category }}</span>
       <h2>{{ resource.title }}</h2>
-      <p>{{ resource.summary }}</p>
+      <p>{{ resource.description }}</p>
     </a>
   {% endfor %}
 </div>

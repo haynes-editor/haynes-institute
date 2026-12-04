@@ -1,5 +1,5 @@
 title: The Haynes Institute
-description: A simple archive and study house for Theology, American history, and classical education.
+description: A library of Black American Reformed history, primary sources, sermons, and Christian teaching.
 url: "https://haynesinstitute.org"
 baseurl: ""
 
@@ -35,6 +35,7 @@ defaults:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 exclude:
   - Gemfile

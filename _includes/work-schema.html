@@ -1,0 +1,20 @@
+{% if page.author and page.category %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": {{ page.url | absolute_url | append: "#work" | jsonify }},
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "genre": {{ page.category | jsonify }},
+  {% if page.source_url %}"isBasedOn": {{ page.source_url | jsonify }},{% endif %}
+  {% if page.topics %}"keywords": {{ page.topics | jsonify }},{% endif %}
+  "author": {
+    "@type": {% if page.author == site.title %}"Organization"{% else %}"Person"{% endif %},
+    "name": {{ page.author | jsonify }}{% if profile %},
+    "url": {{ profile | absolute_url | jsonify }}{% endif %}
+  }
+}
+</script>
+{% endif %}

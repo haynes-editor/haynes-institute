@@ -5,7 +5,9 @@ people: [Jupiter Hammon]
 category: Poem
 date_text: "1778"
 status: Digital text
-summary: "Hammon addresses fellow poet Phillis Wheatley. The title retains the spelling Wheatly from the broadside."
+description: "Hammon addresses fellow poet Phillis Wheatley. The title retains the spelling Wheatly from the broadside."
+source_citation: "Broadside dated Hartford, August 4, 1778. Digital text follows the linked broadside transcription."
+source_url: "https://en.wikisource.org/wiki/An_Address_to_Miss_Phillis_Wheatly"
 topics: ["Phillis Wheatley Peters","Salvation"]
 ---
 

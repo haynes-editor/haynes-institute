@@ -5,7 +5,8 @@ category: Address
 author: Nannie H. Burroughs
 date_text: September 8, 1955
 status: Transcribed address
-summary: Nannie H. Burroughs calls Black Baptists to a renewed, dogged determination in Christian civilization, moral uplift, self-help, and productive responsibility.
+description: Nannie H. Burroughs calls Black Baptists to a renewed, dogged determination in Christian civilization, moral uplift, self-help, and productive responsibility.
+source_citation: "The Seventh Annual Message of Miss Nannie H. Burroughs to the Woman's Convention Auxiliary to the National Baptist Convention, U.S.A., September 8, 1955."
 featured: false
 published: false
 people:

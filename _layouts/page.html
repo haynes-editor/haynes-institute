@@ -2,6 +2,6 @@
 layout: default
 ---
 
-<article class="page-content {{ page.page_class }}">
+<article class="page-content {{ page.page_class }}"{% if page.search_format %} data-pagefind-body data-pagefind-filter="Format:{{ page.search_format | escape }}"{% endif %}>
   {{ content }}
 </article>

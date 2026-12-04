@@ -4,7 +4,8 @@ category: Sermon Excerpt
 author: Lemuel Haynes
 date_text: From "Saturday Evening Sermon"
 status: Transcribed excerpt
-summary: Lemuel Haynes on the agency of the Holy Spirit in regeneration, the fruits of the new birth, and the necessity of being born again.
+description: Lemuel Haynes on the agency of the Holy Spirit in regeneration, the fruits of the new birth, and the necessity of being born again.
+source_citation: "Excerpt from Saturday Evening Sermon, in the section on the nature of regeneration."
 featured: true
 people:
   - Lemuel Haynes

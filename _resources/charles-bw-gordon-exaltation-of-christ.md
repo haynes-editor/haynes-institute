@@ -5,7 +5,8 @@ subtype: Transcription
 author: Charles B. W. Gordon
 date_text: 1895
 status: Transcribed sermon
-summary: Charles B. W. Gordon preaches Psalm 110:1 on Christ's exaltation, his victory over sin and Satan, and the Father's subjugation of Christ's enemies.
+description: Charles B. W. Gordon preaches Psalm 110:1 on Christ's exaltation, his victory over sin and Satan, and the Father's subjugation of Christ's enemies.
+source_citation: "Select Sermons, vol. 1, 3rd ed. (Petersburg, Virginia: C. B. W. Gordon and Company, 1895), sermon III."
 featured: false
 people:
   - Charles B. W. Gordon

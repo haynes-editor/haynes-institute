@@ -47,6 +47,16 @@ Downloadable books, catechisms, confessions, and ministry resources for doctrine
 ## Doctrine, Devotion, and Apologetics
 
 <div class="book-list">
+  <a class="book-card" href="https://www.reformedfaithmission.weebly.com/uploads/8/3/0/9/8309462/one_true_god_by_paul_washer.pdf">
+    <span>Doctrine of God</span>
+    <h2>One True God</h2>
+    <p>Paul Washer</p>
+  </a>
+  <a class="book-card" href="https://frame-poythress.org/wp-content/uploads/2019/01/PoythressVernTheophanyABiblicalTheologyOfGodsAppearing.pdf">
+    <span>Doctrine of God</span>
+    <h2>Theophany</h2>
+    <p>Vern S. Poythress</p>
+  </a>
   <a class="book-card" href="https://dwynrhh6bluza.cloudfront.net/website_uploads/documents/e-books/PDFs/good-1402432742.pdf">
     <span>Manhood and Womanhood</span>
     <h2>Good: The Joy of Christian Manhood and Womanhood</h2>
@@ -75,6 +85,11 @@ Downloadable books, catechisms, confessions, and ministry resources for doctrine
 ## Pastoral Ministry
 
 <div class="book-list">
+  <a class="book-card" href="https://www.monergism.com/thethreshold/sdg/broadus/A%20Treatise%20on%20the%20Preparation%20a%20-%20John%20A.%20Broadus.pdf">
+    <span>Preaching</span>
+    <h2>A Treatise on the Preparation and Delivery of Sermons</h2>
+    <p>John A. Broadus</p>
+  </a>
   <a class="book-card" href="http://document.desiringgod.org/brothers-we-are-not-professionals-en.pdf?ts=1618844524">
     <span>Pastoral Ministry</span>
     <h2>Brothers, We Are Not Professionals</h2>

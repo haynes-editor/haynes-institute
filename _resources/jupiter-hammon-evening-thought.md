@@ -5,7 +5,9 @@ people: [Jupiter Hammon]
 category: Poem
 date_text: "Dated December 25, 1760; printed 1761"
 status: Digital text
-summary: "Hammon's first printed poem, a call to seek salvation in Christ."
+description: "Hammon's first printed poem, a call to seek salvation in Christ."
+source_citation: "Broadside dated December 25, 1760 and printed in 1761. Digital text follows the linked broadside transcription."
+source_url: "https://en.wikisource.org/wiki/An_Evening_Thought"
 topics: ["Salvation","Repentance"]
 ---
 

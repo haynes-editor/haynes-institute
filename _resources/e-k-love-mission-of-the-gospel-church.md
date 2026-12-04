@@ -4,7 +4,9 @@ author: "E. K. Love"
 category: Sermon
 date_text: "1880"
 status: Source linked
-summary: "Love addresses the mission of the gospel church."
+description: "Love addresses the mission of the gospel church."
+source_citation: "Baltimore: J. F. Weishampel, Jr., 1880. Daniel A. P. Murray Pamphlet Collection, Library of Congress."
+source_url: "https://www.loc.gov/item/90898307/"
 topics: [Church, Missions]
 ---
 

@@ -7,7 +7,7 @@ permalink: /catechisms-confessions-worship/
 
 # Catechisms, Confessions, and Worship
 
-These documents help churches and households confess the faith, teach the faith, and order worship with clarity. They come from Baptist, Reformed, Presbyterian, Anglican, and Methodist streams of Protestant Christianity.
+These documents help churches and households confess the faith, teach the faith, and order worship with clarity. They come from Baptist, Reformed, Presbyterian, and Anglican streams of Protestant Christianity.
 
 <div class="book-list">
   <a class="book-card" href="{{ '/assets/downloads/theological-kernels-reader-edition.pdf' | relative_url }}">
@@ -34,10 +34,5 @@ These documents help churches and households confess the faith, teach the faith,
     <span>Anglican · Worship and Prayer Book · 1979 Edition</span>
     <h2>The Book of Common Prayer</h2>
     <p>A liturgical prayer book containing orders for worship, prayers, collects, and church rites in the Anglican tradition.</p>
-  </a>
-  <a class="book-card" href="{{ '/resources/ame-catechisms/' | relative_url }}">
-    <span>African Methodist Episcopal · Catechism Collection · 19th Century</span>
-    <h2>Old AME Catechisms</h2>
-    <p>A planned collection of early AME catechetical materials for studying doctrine, memory, and moral formation in Black ecclesial education.</p>
   </a>
 </div>

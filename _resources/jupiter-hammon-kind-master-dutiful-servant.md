@@ -5,7 +5,9 @@ people: [Jupiter Hammon]
 category: Poem
 date_text: "1783"
 status: Source linked
-summary: "A dialogue in verse printed with Hammon's prose exhortation An Evening's Improvement."
+description: "A dialogue in verse printed with Hammon's prose exhortation An Evening's Improvement."
+source_citation: "Verse dialogue printed with An Evening's Improvement (1783)."
+source_url: "https://digitalcommons.unl.edu/etas/65/"
 topics: ["Slavery","Christian Duty"]
 ---
 

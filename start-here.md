@@ -8,7 +8,7 @@ layout: page
 
 The Haynes Institute is being built as a plain, durable library for theology, American history, and classical education.
 
-The first goal is simple: gather sources that deserve to be read, taught, and remembered. That includes sermons by Lemuel Haynes, Jupiter Hammon's address to the Black people of New York, old AME catechisms, and historical accounts of men and women whose lives strengthened churches, schools, families, and civic life.
+The first goal is simple: gather sources that deserve to be read, taught, and remembered. That includes sermons by Lemuel Haynes, Jupiter Hammon's address to the Black people of New York, and historical accounts of men and women whose lives strengthened churches, schools, families, and civic life.
 
 ## How to Use the Site
 

@@ -34,7 +34,7 @@ The Haynes Institute receives Johnson as an important figure because he represen
     <a class="resource-index__item" href="{{ resource.url | relative_url }}">
       <span>{{ resource.category }}</span>
       <h2>{{ resource.title }}</h2>
-      <p>{{ resource.summary }}</p>
+      <p>{{ resource.description }}</p>
     </a>
   {% endfor %}
 </div>

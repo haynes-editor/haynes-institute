@@ -1,5 +1,6 @@
 ---
 title: The Haynes Institute
+description: Read recovered works from Black American Christian history and browse Reformed sermons, biographies, and video teaching.
 body_class: home
 ---
 
@@ -18,7 +19,8 @@ body_class: home
     <p class="hero__lead">Charles B. W. Gordon preaches Psalm 110:1 on Christ's exaltation, his victory over sin and Satan, and the Father's subjugation of Christ's enemies.</p>
     <div class="hero__actions">
       <a class="button button--primary" href="{{ '/resources/charles-bw-gordon-exaltation-of-christ/' | relative_url }}">Read the Sermon</a>
-      <a class="button button--secondary" href="{{ '/resources/' | relative_url }}">Browse Resources</a>
+      <a class="button button--secondary" href="{{ '/resources/' | relative_url }}">Browse Written Works</a>
+      <a class="button button--secondary" href="{{ '/videos/' | relative_url }}">Watch Videos</a>
     </div>
   </div>
   <aside class="hero__feature" aria-label="Featured sermon">
@@ -204,18 +206,14 @@ body_class: home
     </a>
     {% assign featured_resources = site.resources | where: "featured", true | sort: "title" %}
     {% for resource in featured_resources limit: 3 %}
-      {% unless resource.title == "Old AME Catechisms" %}
-        {% assign resource_link = resource.url %}
-        {% if resource.title == "Great Men and Their Deeds" %}
-          {% assign resource_link = '/files/' %}
-        {% elsif resource.title == "Lemuel Haynes' Sermons" %}
-          {% assign resource_link = '/lemuel-haynes-works/' %}
-        {% endif %}
-        <a class="source-list__item" href="{{ resource_link | relative_url }}">
-          <span>{{ resource.category }}</span>
-          <strong>{{ resource.title }}</strong>
-        </a>
-      {% endunless %}
+      {% assign resource_link = resource.url %}
+      {% if resource.title == "Great Men and Their Deeds" %}
+        {% assign resource_link = '/files/' %}
+      {% endif %}
+      <a class="source-list__item" href="{{ resource_link | relative_url }}">
+        <span>{{ resource.category }}</span>
+        <strong>{{ resource.title }}</strong>
+      </a>
     {% endfor %}
   </div>
 </section>

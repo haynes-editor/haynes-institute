@@ -4,7 +4,9 @@ author: "Spencer Snell"
 category: Testimony
 date_text: "May 1889"
 status: Digital text
-summary: "Snell recounts his education, conversion, and call to ministry in The American Missionary."
+description: "Snell recounts his education, conversion, and call to ministry in The American Missionary."
+source_citation: "The American Missionary, May 1889, pp. 136-137."
+source_url: "https://readingroo.ms/1/6/1/1/16118/16118-h/16118-h.htm#Page_136"
 topics: [Conversion, Education, Ministry]
 ---
 
