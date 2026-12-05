@@ -226,8 +226,8 @@ body_class: home
   <div class="mini-about__mark">H</div>
   <div class="mini-about__content">
     <p class="eyebrow">About the Institute</p>
-    <h2>Recover the past. Live the faith. Build the future.</h2>
-    <p>The Haynes Institute gathers theology, American history, and classical education resources for households, churches, teachers, and lifelong learners seeking Christ-centered formation.</p>
+    <h2>Recovering the fullness of America’s Reformed heritage for homes and churches today.</h2>
+    <p>Many works of our Reformed American forebears are out of print and little read in churches today. The sermons, books, and devotional writings of these Christians form part of the shared inheritance of the American church—a testimony to the proclamation of Christ and his grace to Americans of every background. The Haynes Institute draws from this treasury and brings these works into use again, equipping homes and churches with resources for sound doctrine, growth in grace, and Christian unity.</p>
     <a class="text-link" href="{{ '/about/' | relative_url }}">Read more about the work</a>
   </div>
 </section>
