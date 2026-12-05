@@ -1,3 +1,15 @@
+- id: bobby-scott
+  title: "Bobby Scott"
+  topic: Preaching and Ministry
+  speaker: Bobby Scott
+  videos:
+    - title: "Keep the Gospel First"
+      url: "https://www.youtube.com/watch?v=o3TToJxE0rY"
+    - title: "God is Enough"
+      url: "https://www.youtube.com/watch?v=a75bfTFfu6M"
+    - title: "Reaching America's Samaria"
+      url: "https://www.youtube.com/watch?v=6irckbLBBz4"
+
 - id: reformed-sermons-and-teaching
   title: "Reformed Sermons and Teaching"
   topic: Doctrine
