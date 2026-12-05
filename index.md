@@ -2,12 +2,6 @@
 title: The Haynes Institute
 description: Read recovered works from Black American Christian history and browse Reformed sermons, biographies, and video teaching.
 body_class: home
-homepage_sermons:
-  - /resources/lemuel-haynes-universal-salvation/
-  - /resources/jonathan-clarkson-gibbs-the-great-commission/
-  - /resources/william-bishop-johnson-wheels-of-providence/
-  - /resources/george-e-morris-what-think-ye-of-christ/
-  - /resources/james-w-c-pennington-government-of-god-over-nations/
 ---
 
 <form class="home-library-search" action="{{ '/search/' | relative_url }}" method="get" role="search" aria-label="Library">
@@ -60,23 +54,6 @@ homepage_sermons:
       <p>J. T. Brown on Baptist doctrine and church polity, in the Haynes Institute reader edition.</p>
     </a>
 
-  </div>
-</section>
-
-<section class="section recommended-section" aria-labelledby="home-sermons-title">
-  <div class="section__header">
-    <h2 id="home-sermons-title">Sermons</h2>
-  </div>
-  <div class="recommended-list">
-    {% for sermon_url in page.homepage_sermons %}
-      {% assign sermon = site.resources | where: "url", sermon_url | first %}
-      {% if sermon %}
-        <a class="article-card" href="{{ sermon.url | relative_url }}">
-          <h3>{{ sermon.title | escape }}</h3>
-          <p>{{ sermon.author | escape }}</p>
-        </a>
-      {% endif %}
-    {% endfor %}
   </div>
 </section>
 
