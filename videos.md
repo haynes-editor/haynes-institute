@@ -351,7 +351,8 @@ Selected video resources for doctrine, church life, preaching, apologetics, miss
   <a class="video-card" href="{{ video.url | escape }}">
     <span>{{ series.topic | escape }}</span>
     <h3>{{ video.title | escape }}</h3>
-    {% if series.speaker %}<p>{{ series.speaker | escape }}</p>{% endif %}
+    {% assign speaker = video.speaker | default: series.speaker %}
+    {% if speaker %}<p>{{ speaker | escape }}</p>{% endif %}
   </a>
   {% endfor %}
 </div>

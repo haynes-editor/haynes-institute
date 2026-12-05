@@ -43,6 +43,11 @@ body_class: home
       <h3>National Baptist Sunday School Lesson Commentary for 1908</h3>
       <p>Read the original volume edited by R. H. Boyd and W. S. Ellington for National Baptist Sunday school teachers.</p>
     </a>
+    <a class="article-card" href="{{ '/resources/john-calvin-institutes/' | relative_url }}">
+      <span>Free PDF</span>
+      <h3>Institutes of the Christian Religion</h3>
+      <p>Many figures in this library drew on the Reformed tradition Calvin helped put into systematic form. Pius quotes W. Bishop Johnson calling Black Baptists Calvinistic while holding Scripture as their supreme authority. Read the <em>Institutes</em> for free to tread those old paths: Christ is at the center, and Scripture is the authority.</p>
+    </a>
     <a class="article-card" href="{{ '/resources/n-h-pius-outline-of-baptist-history/' | relative_url }}">
       <span>Baptist History</span>
       <h3>An Outline of Baptist History</h3>

@@ -1,3 +1,26 @@
+- id: reformed-sermons-and-teaching
+  title: "Reformed Sermons and Teaching"
+  topic: Doctrine
+  videos:
+    - title: "It Depends on Faith"
+      speaker: Kevin DeYoung
+      url: "https://www.youtube.com/watch?v=MtfPHv3F2Lc"
+    - title: "The Spirit of Adoption"
+      speaker: Chad Van Dixhoorn
+      url: "https://www.youtube.com/watch?v=C7o1nnPxEfA"
+    - title: "Blood Throughout the Land"
+      speaker: Kevin DeYoung
+      url: "https://www.youtube.com/watch?v=QCg24wOnqcs"
+    - title: "Questions & Answers with Hamilton, Johnston, and Mbewe"
+      speaker: "Hamilton, Johnston, and Mbewe"
+      url: "https://www.youtube.com/watch?v=F6Oo3wQO_fI"
+    - title: "The First Promise of Grace"
+      speaker: R. C. Sproul
+      url: "https://www.youtube.com/watch?v=UIUN9Ut2Iow"
+    - title: "Justified by Faith"
+      speaker: Michael Reeves
+      url: "https://www.youtube.com/watch?v=U3KVcXJtaco"
+
 - id: attributes-of-god
   title: "The Attributes of God"
   topic: Doctrine
