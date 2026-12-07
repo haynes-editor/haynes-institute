@@ -188,11 +188,10 @@ body_class: home
       <h3>What is Sanctification</h3>
       <p>Parrish teaches sanctification as consecration to holy service, progressive holiness, and the Spirit's work through the truth of God's Word.</p>
     </a>
-    <a class="article-card" href="{{ '/resources/william-bishop-johnson-coming-of-shiloh/' | relative_url }}">
-      <span>Missionary Sermon</span>
-      {% include author-badge.html author="William Bishop Johnson" %}
-      <h3>The Coming of Shiloh</h3>
-      <p>Johnson preaches Christ as the promised Shiloh, the certainty of God's prophecy, and the gathering of the nations to his reign.</p>
+    <a class="article-card" href="{{ '/resources/report-of-the-committee-on-education-1871/' | relative_url }}">
+      <span>Convention Report · 1871</span>
+      <h3>Report of the Committee on Education</h3>
+      <p>J. H. Magee, Rufus L. Perry, Edmund Kelly, T. D. Miller, and the Hon. H. Thompson call on Baptist ministers to study the doctrines of grace.</p>
     </a>
   </div>
 </section>
