@@ -210,7 +210,7 @@ body_class: home
     {% assign featured_resources = site.resources | where: "featured", true | sort: "title" %}
     {% for resource in featured_resources limit: 3 %}
       {% assign resource_link = resource.url %}
-      {% if resource.title == "Great Men and Their Deeds" %}
+      {% if resource.title == "Faithful Men and Their Deeds" %}
         {% assign resource_link = '/files/' %}
       {% endif %}
       <a class="source-list__item" href="{{ resource_link | relative_url }}">

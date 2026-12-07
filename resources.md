@@ -18,7 +18,7 @@ page_class: wide-page library-catalog
   {% assign resources = site.resources | sort: "title" %}
   {% for resource in resources %}
     {% assign resource_link = resource.url %}
-    {% if resource.title == "Great Men and Their Deeds" %}
+    {% if resource.title == "Faithful Men and Their Deeds" %}
       {% assign resource_link = '/files/' %}
     {% endif %}
     {% include catalog-work.html work=resource url=resource_link %}
