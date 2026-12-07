@@ -11,7 +11,7 @@
   {% if page.source_url %}"isBasedOn": {{ page.source_url | jsonify }},{% endif %}
   {% if page.topics %}"keywords": {{ page.topics | jsonify }},{% endif %}
   {% if page.credit_role == "Editor" %}"editor"{% else %}"author"{% endif %}: {
-    "@type": {% if page.author == site.title %}"Organization"{% else %}"Person"{% endif %},
+    "@type": {% if page.author_type == "Organization" or page.author == site.title %}"Organization"{% else %}"Person"{% endif %},
     "name": {{ page.author | jsonify }}{% if profile %},
     "url": {{ profile | absolute_url | jsonify }}{% endif %}
   }

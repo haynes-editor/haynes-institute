@@ -21,6 +21,18 @@ These biographies gather resources by person so readers can move directly into a
     <h2>Richard Henry Boyd Biography</h2>
     <p>Baptist minister, editor, and founder of the National Baptist Publishing Board.</p>
   </a>
+  <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/perry/' | relative_url }}">
+    <img class="author-thumb" src="{{ '/assets/images/authors/rufus-l-perry.png' | relative_url }}" alt="">
+    <span>Rufus L. Perry</span>
+    <h2>Rufus L. Perry Biography</h2>
+    <p>Brooklyn Baptist pastor and editor of <em>The Sunbeam</em> and the <em>National Monitor</em>.</p>
+  </a>
+  <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/magee/' | relative_url }}">
+    <img class="author-thumb author-image--magee" src="{{ '/assets/images/authors/james-h-magee.png' | relative_url }}" alt="">
+    <span>James H. Magee</span>
+    <h2>James H. Magee Biography</h2>
+    <p>Cincinnati Baptist pastor, student of Charles Spurgeon, and author of <em>The Night of Affliction and Morning of Recovery</em>.</p>
+  </a>
   <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/haynes/' | relative_url }}">
     <img class="author-thumb" src="{{ '/assets/images/authors/lemuel-haynes.jpg' | relative_url }}" alt="Illustrated portrait of Lemuel Haynes">
     <span>Lemuel Haynes</span>

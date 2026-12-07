@@ -855,6 +855,10 @@ a {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+
+.author-image--magee {
+  object-position: 12% center;
+}
 .resource-callout {
   background: var(--soft-panel);
   border: 1px solid var(--line);

@@ -1,0 +1,36 @@
+---
+title: "Justification by Faith: An 1854 Baptist Circular"
+author: "American Baptist Missionary Convention"
+author_type: Organization
+credit_role: "Issuing body"
+category: Circular Letter
+date_text: "1854"
+status: Transcribed
+description: "An 1854 Baptist convention circular on Christ's obedience and blood, the imputation of his righteousness, and why justification by faith sends the church out to preach the Gospel."
+source_citation: "Report of the Fourteenth Anniversary of the American Baptist Missionary Convention (1854), pp. 14-16. Digital Resources Collection, Southern Baptist Historical Library and Archives, Nashville, Tennessee."
+source_url: "https://s3.amazonaws.com/media2.sbhla.org/aaa/misc/ABMC_1854.pdf#page=8"
+topics: ["Baptist", "Justification", "Faith", "Doctrines of Grace", "Missions", "Slavery"]
+---
+
+*Originally printed as “Circular Letter to the Ministers and Messengers of the American Baptist Missionary Convention.” The convention read and accepted the letter in 1854. The printed text is unsigned. Line breaks and spacing have been regularized; the wording at the turn between pages 14 and 15 is retained as printed.*
+
+[Page images: pp. 14–15]({{ '/assets/images/abmc-1854-circular-pp14-15.png' | relative_url }}) · [Page image: p. 16]({{ '/assets/images/abmc-1854-circular-p16.png' | relative_url }}) · [Read the original volume](https://s3.amazonaws.com/media2.sbhla.org/aaa/misc/ABMC_1854.pdf#page=8)
+
+## Transcription
+
+Dear Brethren:
+
+The design of this annual Epistle seems to be to bring to the practical consideration of the Convention some point of doctrine or duty which has a present and special interest for the children of God and its members. We therefore call your attention to the doctrine of *Justification developed in the Christian mission, subjugating the world to* “Jesus. And by him all that believe are justified from all things.” Justification is a distinct blessing of grace. The efficient cause is God. The cause His grace. The procuring cause, the blood of Christ. The persons that are justified, are those that are pardoned, to whom God imputes the righteousness of Christ to their justification. Pardon and justification commence together, and both are finished simultaneously. Justification is a pronouncing persons righteous, as if they had never sinned, and clothing them with change of raiment. It entitles to everlasting life, and all that believe are made heirs according to the hope of eternal life. It required for the justification of sinners, the holiness of the human nature of Christ, the perfect obedience of his life and bloodshed. Suffering of death are and must be imputed. The righteousness of Christ, by which persons are justified, is the fulfilling of the law. He is the fulfilling end of the law, for righteousness, and this righteousness is inherent in him. Rom. 10:4. The word *justify* is a law term, and used in judicial affairs, transacted in courts of judicature. All have transgressed the law, and are pronounced guilty before the Lord. When they are justified by the obedience and blood of Jesus, they are cleared of all charge, acquitted and absolved, and free from condemnation and death, and adjudged to eternal life.
+
+Justification passed on Christ as the *head and representative* of all that believe in Him. This doctrine is a fundamental article of the gospel. The apostles and early laborers made it their chief study. It most effectually cuts the sinews of *covetousness*, *oppression* and *popery*, the anti-Christian doctrines of *slavery*, *penance* and *purgatory*; of *pardons* and *indulgences*; of *merits* of good works, works of *supererogation*. And many of those who practised curious arts, brought their books together, and burned them before all men. Now this act of justification is ascribed to the Trinity. God the Father is the Justifier of them that believe in Jesus; God the Son “by his knowledge, shall justify many.” God the Holy Spirit brings near the righteousness of Christ, externally by the ministry of the word, and internally by the illumination of grace. Thus faith is wrought in those who have become convinced and enlightened by its teachings. With joy they receive it as their justifying righteousness, and the sentence of justification is pronounced on their conscience by the Comforter in the name of the Lord Jesus, and by the Spirit of our God. The objects of this justification are the ungodly. They are arraigned before God the Judge of all. The Spirit of truth bears witness against them, and their hearts condemn them; God is greater than their hearts, and knoweth all things. Mercy arrests the process. Faith cometh by hearing, and justification, as it terminates in the conscience of believers, the scriptures style justification by faith. Who will go? and who will aid those that carry the glad tidings of justification! Rom. 4:2–5. The object of this Convention is to propagate the gospel of Christ. By this article we stand, or fall; as this is, the Convention is. If it obtains, the Convention is in a well-settled and prosperous state; but if this lose ground and is rejected, it is in a ruinous one. This is the ground and foundation of all solid joy, peace and comfort in this life, and hope of eternal glory hereafter. Let us follow the cheerful givers, and those that preached in demonstration of the Spirit and of power.
+
+> The company who first began,\
+> One part in heaven, at God's right hand;\
+> The residue that's now below\
+> Are marching on to Jordan's shore.
+
+They were drawn from their distant and detached positions harmonizing their jarring natures, and fusing all their hearts and interests into one. Converging from the most opposite points, they met at the cross; here every heart found itself allied to other Christian hearts, and the whole feeling themselves reinforced with the benevolence of Heaven, would meditate the conversion of sinners. As often as they approached the throne of grace, they found themselves touching the springs of that heavenly grace which pronounced them righteous, as if they had never sinned. As often as they thought of that favor and love which embraced them, their hearts burned with tenfold fervor; the selfishness of their natures consumed, the most enlarged designs of benevolence seemed too small; the most costly sacrifices too cheap; that they voluntarily plunged into the boundless field of benevolence. The world was taken by surprise. It never had beheld such persons—every thing gave way before them; city after city, and province after province, capitulated. Diversified as they were in mind, country, condition or age, one interest prevailed, the subject of emulation—which should do most for the enlargement of Christ's kingdom. To attempt to revolutionize the world without the guiding light of sound wisdom, is the commission of an outrageous offence against God and man.
+
+Brethren and friends of the American Baptist Missionary Convention, what is to become of the millions who inhabit our world? We of this nation number four millions,\* and are multiplying rapidly. Let us give liberally. But the laborers are few; pray ye therefore the Lord of the harvest that he will send forth laborers into his harvest.
+
+\* The colored people, bond and free, of North America.

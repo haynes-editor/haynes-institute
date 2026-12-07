@@ -42,3 +42,8 @@ The following was offered as an amendment by Rev. H. Williams, seconded and adop
 All of which we respectfully submit.
 
 J. H. Magee, R. L. Perry, E. Kelly, T. D. Miller, Hon. H. Thompson, Committee.
+
+## Committee Profiles
+
+- [James H. Magee]({{ '/files/magee/' | relative_url }})
+- [Rufus L. Perry]({{ '/files/perry/' | relative_url }})
