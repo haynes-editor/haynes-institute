@@ -1,5 +1,5 @@
 ---
-title: Great Men and Their Deeds
+title: Faithful Men and Their Deeds
 category: Historical Accounts
 status: Growing collection
 description: Biographical sketches of leaders, ministers, teachers, soldiers, builders, and reformers.
