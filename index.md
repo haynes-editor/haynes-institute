@@ -19,6 +19,7 @@ body_class: home
     <p class="hero__lead">Charles B. W. Gordon preaches Psalm 110:1 on Christ's exaltation, his victory over sin and Satan, and the Father's subjugation of Christ's enemies.</p>
     <div class="hero__actions">
       <a class="button button--primary" href="{{ '/resources/charles-bw-gordon-exaltation-of-christ/' | relative_url }}">Read the Sermon</a>
+      <a class="button button--secondary" href="{{ '/start-here/' | relative_url }}">Start Here</a>
       <a class="button button--secondary" href="{{ '/resources/' | relative_url }}">Browse Written Works</a>
       <a class="button button--secondary" href="{{ '/videos/' | relative_url }}">Watch Videos</a>
     </div>

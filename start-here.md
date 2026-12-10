@@ -1,20 +1,22 @@
 ---
 title: Start Here
-description: A short orientation to the Haynes Institute.
+description: Start reading the Haynes Institute's free library with three recovered sermons by Charles B. W. Gordon, E. K. Love, and A. M. Newman.
 layout: page
 ---
 
 # Start Here
 
-The Haynes Institute is being built as a plain, durable library for theology, American history, and classical education.
+The Haynes Institute recovers the fullness of America's Reformed heritage for homes and churches today. Start with three sermons you can read in full, in the preachers' own words.
 
-The first goal is simple: gather sources that deserve to be read, taught, and remembered. That includes sermons by Lemuel Haynes, Jupiter Hammon's address to the Black people of New York, and historical accounts of men and women whose lives strengthened churches, schools, families, and civic life.
+## Three Sermons to Read
 
-## How to Use the Site
+1. Charles B. W. Gordon, [*The Exaltation of Christ and the Subjugation of His Enemies*]({{ '/resources/charles-bw-gordon-exaltation-of-christ/' | relative_url }}). Gordon preaches Psalm 110:1 on Christ's reign and victory over sin and Satan.
+2. E. K. Love, [*What Is Regeneration?*]({{ '/resources/e-k-love-what-is-regeneration/' | relative_url }}). Love asks what it means to be born again and explains the work of the Holy Spirit in giving new life.
+3. A. M. Newman, [*The Preciousness of the Soul's Redemption*]({{ '/resources/a-m-newman-preciousness-of-the-souls-redemption/' | relative_url }}). Newman begins with the cost of emancipation, then turns to the greater price Christ paid to redeem the soul.
 
-- Browse the resource library for primary sources and historical entries.
-- Read guides for introductions, teaching paths, and family study.
-- Return often as texts, notes, and collections are added.
+## Keep Reading
+
+[Browse the written library]({{ '/resources/' | relative_url }}), [search the collection]({{ '/search/' | relative_url }}), or [read how the Institute began]({{ '/about/' | relative_url }}).
 
 ## Editorial Commitments
 
