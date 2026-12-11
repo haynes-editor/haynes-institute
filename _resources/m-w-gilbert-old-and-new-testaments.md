@@ -6,7 +6,7 @@ category: Doctrinal Essay
 date_text: "March 1901"
 status: Transcribed
 description: "M. W. Gilbert traces God's promise from Genesis through Abraham, the sacrifices, and David's throne to its fulfillment in Christ."
-source_citation: "The Baptist Magazine, March 1901, pp. 227-230."
+source_citation: "The Baptist Magazine, March 1901, pp. 227-230; the editors credit the National Baptist Union on p. 241."
 source_url: "https://media2.sbhla.org.s3.amazonaws.com/aaa/national_baptist_magazine/nb_mag_1901_03.pdf#page=3"
 topics: ["Scripture", "Biblical Theology", "Covenant", "Christology"]
 ---
