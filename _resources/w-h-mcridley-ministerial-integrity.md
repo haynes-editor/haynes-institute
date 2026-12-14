@@ -11,6 +11,8 @@ source_url: "https://media2.sbhla.org.s3.amazonaws.com/aaa/national_baptist_maga
 topics: ["Pastoral Ministry", "Church Life", "Christian Character"]
 ---
 
+**Read alongside:** [*Turn the Rascals Out*]({{ '/resources/turn-the-rascals-out/' | relative_url }}), an unsigned September 1901 editorial on the church's responsibility when a minister leaves his people worse off.
+
 ## Reading Text
 
 *W. H. McRidley, D. D., Ky.*
