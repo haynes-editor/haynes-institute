@@ -1,12 +1,12 @@
 ---
 title: Biographies
-description: Biographical catalogs of important figures in the Haynes Institute archive.
+description: Biographies of people and guides to churches and institutions in the Haynes Institute archive.
 layout: page
 ---
 
 # Biographies
 
-These biographies gather resources by person so readers can move directly into a particular author's life, writings, addresses, sermons, and related historical material.
+Explore the lives and writings of individual authors and the churches and institutions where they served.
 
 <div class="resource-index">
   <a class="resource-index__item resource-index__item--with-image" href="{{ '/files/sanders/' | relative_url }}">
@@ -67,5 +67,15 @@ These biographies gather resources by person so readers can move directly into a
     <span>E. K. Love</span>
     <h2>E. K. Love Biography</h2>
     <p>Pastoral, historical, missionary, and denominational work related to Emanuel King Love.</p>
+  </a>
+</div>
+
+## Churches and Institutions
+
+<div class="resource-index">
+  <a class="resource-index__item" href="{{ '/guides/lowcountry-reformed-episcopalians/' | relative_url }}">
+    <span>Church History Guide</span>
+    <h3>Lowcountry Reformed Episcopalians</h3>
+    <p>Meet the ministers, teachers, and lay leaders who served these South Carolina congregations, with links to their signed reports.</p>
   </a>
 </div>
