@@ -1,17 +1,17 @@
 ---
-title: "Dedication Sermon"
+title: "The Banner and Its Truths"
 author: Amos Gerry Beman
 people: [Amos Gerry Beman]
 category: Sermon
 date_text: "May 23, 1845; preached again February 20, 1846"
 status: Transcribed
 description: "Preaching Psalm 20:5 at the dedication of Temple Street Congregational Church, Amos Gerry Beman sets out the truths the church is to proclaim: Christ as the only Saviour, the Holy Spirit as the author of regeneration, and the authority of Scripture in faith and practice."
-source_citation: "Amos Gerry Beman Scrapbooks, vol. III, JWJ MSS 105, Beinecke Rare Book and Manuscript Library, Yale University, manuscript cover and pp. 1-30."
+source_citation: "Dedication Sermon, Amos Gerry Beman Scrapbooks, vol. III, JWJ MSS 105, Beinecke Rare Book and Manuscript Library, Yale University, manuscript cover and pp. 1-30."
 source_url: "https://collections.library.yale.edu/catalog/2016995"
 topics: ["Congregational", "Church Life", "Scripture", "Divinity of Christ", "Holy Spirit", "Regeneration", "Sanctification"]
 ---
 
-Beman's manuscript records two occasions for this sermon: the dedication of Temple Street Congregational Church in New Haven, Connecticut, on May 23, 1845, and the dedication of the Second Congregational Church in Pittsfield, Massachusetts, on February 20, 1846.
+Beman's manuscript, titled *Dedication Sermon*, records two occasions for this sermon: the dedication of Temple Street Congregational Church in New Haven, Connecticut, on May 23, 1845, and the dedication of the Second Congregational Church in Pittsfield, Massachusetts, on February 20, 1846.
 
 ## Manuscript Images
 
@@ -34,7 +34,7 @@ Beman's manuscript records two occasions for this sermon: the dedication of Temp
 
 The reading text joins words split by line or page breaks and lightly regularizes spelling and punctuation. Brackets mark uncertain or supplied readings and significant manuscript annotations. The working manuscript includes further closing remarks after the first conclusion.
 
-## The Banner and Its Truths
+## The Truths on the Banner
 
 [Manuscript pp. 1-2](https://collections.library.yale.edu/iiif/2/1064961/full/full/0/default.jpg)
 
