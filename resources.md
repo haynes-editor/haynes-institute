@@ -14,6 +14,8 @@ page_class: wide-page library-catalog
   <a href="{{ '/reformed-history-timeline/' | relative_url }}">Timeline</a>
 </nav>
 
+<p><a href="{{ '/guides/lowcountry-reformed-episcopalians/' | relative_url }}">Guide to the Lowcountry Reformed Episcopalians</a></p>
+
 <ul class="catalog-list" aria-label="Written works">
   {% assign resources = site.resources | sort: "title" %}
   {% for resource in resources %}
