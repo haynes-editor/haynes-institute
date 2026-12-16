@@ -18,6 +18,6 @@ What Pius said, though, hadn't been our experience. Growing up in predominantly 
 
 We found that several good saints had already begun to recover the names and works you'll encounter on this site. We also found that catalogs and microfilms scattered across colleges and universities hold a story of the Black American church that predates the one we had come to know.
 
-Before there was a Social Gospel, before Black liberation theology flooded our pulpits, before Martin Luther King Jr. became the quintessential "Black pastor," the doctrines of grace were sweetening the sojourns of many a Negro saint, even in the midst of segregation and persecution.
+Before there was a Social Gospel, before Black liberation theology with its many errors flooded our pulpits, before Martin Luther King Jr. became the quintessential “Black pastor” while yet rejecting every essential of the Christian faith, the doctrines of grace were sweetening the sojourns of many a Negro saint, even in the midst of segregation and persecution.
 
 The Haynes Institute exists to recover these primary sources and share them with you in their own voices, for your joy, that Christ's church might be built up: healthy, strong, and radiant.
